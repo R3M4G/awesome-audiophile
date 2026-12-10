@@ -13,6 +13,7 @@
 * [Lossless Audio Checker](http://losslessaudiochecker.com/) - A utility to check if flac/wav file is truly lossless or not.
 * [spek](http://spek.cc/) - Acoustic Spectrum Analyser
 * [Audacity](https://www.audacityteam.org/) - Open Source audio recorder/editor
+* [split2flac-rs](https://github.com/gekowa/split2flac-rs) - Splits a single-file FLAC album into tagged tracks using its CUE sheet.
 
 ## Downloaders
 > Softwares and apps to download music
